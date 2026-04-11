@@ -5,4 +5,4 @@
 4. **Connect your Arduino Nano** to the expansion board
 5. **Attach motors** to the motor connectors
 6. **Install the library** - Arduino Library coming soon..
-7. **Upload example code** and start building! (look at links)
+7. **Upload example code** from [Examples](https://github.com/jeskodevv/motrix/blob/main/src/examples) and start building! 
